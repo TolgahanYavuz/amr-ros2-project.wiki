@@ -1,5 +1,3 @@
-# Project Motivation and Goals
-
 ## Background
 My name is Tolgahan and I am currently working as an intern at Schaeffler Greater China in Shanghai, being part of the humanoid robot development team. Recently graduating with a second bachelor's degree from Tongji University, I developed a strong interest in robotics. While robot simulation was part of my thesis in China, I previously built a basic robot car at Heilbronn University of Applied Sciences, where I gained first insights into ROS2 and Raspberry Pi. Living in China for a year, I witnessed firsthand the rapid development of robotics and autonomous systems, which motivated me to pursue a career in this field.
 
